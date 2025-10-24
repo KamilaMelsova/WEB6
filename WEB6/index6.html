@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles6.css">
+  <title>JavaScript Basics</title>
+</head>
+<body>
+  <div class="container">
+    <section class="block" id="changing-content">
+      <h2>Changing content</h2>
+      <p id="para">Unchanged</p>
+      <button id="changeTextBtn">Change paragraph text</button>
+    </section>
+
+    <section class="block" id="changing-styles">
+      <h2>Changing styles</h2>
+      <div id="colorBlock" class="block">Cake and Pie</div>
+      <button id="bgColorBtn">Change background color</button>
+      <button id="fontSizeBtn">Change font size</button>
+    </section>
+
+    <section class="block" id="create-remove">
+      <h2>Create and remove elements</h2>
+      <ul id="itemList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+      </ul>
+      <button id="addItemBtn">Add item</button>
+      <button id="removeItemBtn">Remove item</button>
+    </section>
+
+    <section class="block" id="mouse-events">
+      <h2>Mouse events</h2>
+      <div id="hoverBox" class="box">Button</div>
+    </section>
+
+    <section class="block" id="keyboard-events">
+      <h2>Keyboard events</h2>
+      <input id="liveInput" placeholder="Type here..." />
+      <p>Current value: <span id="liveOutput"></span></p>
+    </section>
+
+    <section class="block" id="form-validation">
+      <h2>Form validation</h2>
+      <form id="sampleForm" novalidate>
+        <div>
+          <label>Name: <input id="nameField" /></label>
+        </div>
+        <div>
+          <label>Email: <input id="emailField" type="email" /></label>
+        </div>
+        <div>
+          <label>Password: <input id="passwordField" type="password" /></label>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formError" class="error" aria-live="polite"></p>
+    </section>
+
+    <section class="block" id="todo">
+      <h2>To-Do app</h2>
+      <input id="taskInput" placeholder="New task" />
+      <button id="addTaskBtn">Add task</button>
+      <ul id="tasksList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
